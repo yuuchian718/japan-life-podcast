@@ -1,1 +1,20 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJzcyB2ZXJzaW9uPSIyLjAiIHhtbG5zOml0dW5lcz0iaHR0cDovL3d3dy5pdHVuZXMuY29tL2R0ZHMvcG9kY2FzdC0xLjAuZHRkIiB4bWxuczphdG9tPSJodHRwOi8vd3d3LnczLm9yZy8yMDA1L0F0b20iPgo8Y2hhbm5lbD4KPHRpdGxlPuaXpeacrOeUn+a0u+mBv+WdkeaMh+WNlzwvdGl0bGU+CjxsaW5rPmh0dHBzOi8vbXVzZS5haTwvbGluaz4KPGxhbmd1YWdlPnpoLWNuPC9sYW5ndWFnZT4KPGRlc2NyaXB0aW9uPumdouWQkeWImuWIsOaXpeacrOeUn+a0u+OAgeWtpuS5oOOAgeWumuWxheaIluaXhea4uOeahOS6uueahOavj+aXpemBv+WdkeaSreWuou+8jOS4u+aMgeacqOadkeS4juWuiOeUsOOAgjwvZGVzY3JpcHRpb24+CjxpdHVuZXM6YXV0aG9yPnNha2Ftb3RvPC9pdHVuZXM6YXV0aG9yPgo8aXR1bmVzOm93bmVyPjxpdHVuZXM6bmFtZT5zYWthbW90bzwvaXR1bmVzOm5hbWU+PGl0dW5lczplbWFpbD51bmlxdWVjLmMxMDBAZ21haWwuY29tPC9pdHVuZXM6ZW1haWw+PC9pdHVuZXM6b3duZXI+CjxpdHVuZXM6ZXhwbGljaXQ+ZmFsc2U8L2l0dW5lczpleHBsaWNpdD4KPGl0ZW0+Cjx0aXRsZT7nrKwx6ZuG77ya5Zyo55WZ5Y2h6ZqP6Lqr5bim77yM5Yia5Yiw5pel5pys5YWI5Yqe6L+Z5Lu25LqLPC90aXRsZT4KPGRlc2NyaXB0aW9uPuWImuWIsOaXpeacrOesrOS4gOS7tuS6i+WFiOWBmuS7gOS5iO+8n+WcqOeVmeWNoeS4uuS7gOS5iOimgemaj+i6q+W4puOAgjwvZGVzY3JpcHRpb24+CjxwdWJEYXRlPldlZCwgMTkgTm92IDIwMjYgMDA6MDA6MDAgKzA5MDA8L3B1YkRhdGU+CjxndWlkIGlzUGVybWFMaW5rPSJmYWxzZSI+amFwYW4tbGlmZS1lcDAxPC9ndWlkPgo8ZW5jbG9zdXJlIHVybD0iaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3l1dWNoaWFuNzE4L2phcGFuLWxpZmUtcG9kY2FzdC9tYWluL2VwMDEubXAzIiBsZW5ndGg9IjE2NzU2MjEiIHR5cGU9ImF1ZGlvL21wZWciLz4KPGl0dW5lczpkdXJhdGlvbj4yMDk8L2l0dW5lczpkdXJhdGlvbj4KPC9pdGVtPgo8L2NoYW5uZWw+CjwvcnNzPgo=
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>日本生活避坑指南</title>
+<link>https://muse.ai</link>
+<language>zh-cn</language>
+<description>面向刚到日本生活、学习、定居或旅游的人的每日避坑播客，主持木村与守田。</description>
+<itunes:author>sakamoto</itunes:author>
+<itunes:owner><itunes:name>sakamoto</itunes:name><itunes:email>uniquec.c100@gmail.com</itunes:email></itunes:owner>
+<itunes:explicit>false</itunes:explicit>
+<item>
+<title>第1集：在留卡随身带，刚到日本先办这件事</title>
+<description>刚到日本第一件事先做什么？在留卡为什么要随身带。</description>
+<pubDate>Wed, 19 Nov 2026 00:00:00 +0900</pubDate>
+<guid isPermaLink="false">japan-life-ep01</guid>
+<enclosure url="https://raw.githubusercontent.com/yuuchian718/japan-life-podcast/main/ep01.mp3" length="1675621" type="audio/mpeg"/>
+<itunes:duration>209</itunes:duration>
+</item>
+</channel>
+</rss>
